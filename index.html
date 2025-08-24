@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+   <body>
+
+   </body>
+
+    <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <div class="logo"><span>∴</span></div>
+        <span>My Portfolio</span>
+      </a>
+      <button class="menu-btn" aria-label="Toggle menu" id="menuBtn">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Intro</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#projects">Projects</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#skills">Skills</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+</header>
+ 
+     <!-- INTRO  -->
+  <section class="Intro" id="home">
+    <div class="container wrap">
+      <div>
+        <span class="badge"> Hello! I'm <strong>&nbsp;Muslima</strong></span>
+        <h1>Designer & Developer crafting delightful digital experiences.</h1>
+        <p class="lead">I blend fashion-forward aesthetics with cutting-edge technology to build clean, performant products that people love to use.</p>
+        <div class="cta">
+          <a class="btn primary" href="#portfolio">View Portfolio</a>
+          <a class="btn" href="#contact">Hire Me</a>
+        </div>
+        <div class="stats">
+          <div class="chip tag"> 50+ projects</div>
+          <div class="chip tag"> 7 awards</div>
+          <div class="chip tag"> Remote-friendly</div>
+        </div>
+      </div>
+    </div>
+  </section>
+   <!-- PORTFOLIO -->
+  <section id="portfolio">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Portfolio</h2>
+        <p class="muted">Selected case studies & highlights</p>
+      </div>
+      <div class="grid portfolio-grid">
+        <article class="card">
+          <img src="image/fashion tech.png" alt="Project 1" />
+          <div class="body">
+            <div class="chip">UI/UX</div>
+            <h3>Fashion Tech App</h3>
+            <p class="muted">Mobile app merging wardrobe planning with AI recommendations.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="image/revmap.jpg" alt="Project 2" />
+          <div class="body">
+            <div class="chip">Web</div>
+            <h3>E‑commerce Revamp</h3>
+            <p class="muted">Conversion‑focused redesign for a boutique apparel brand.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="image/Lookbook.jpg" alt="Project 3" />
+          <div class="body">
+            <div class="chip">Frontend</div>
+            <h3>Interactive Lookbook</h3>
+            <p class="muted">Scroll‑driven storytelling for a seasonal collection launch.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Projects</h2>
+        <p class="muted">Recent builds and experiments</p>
+      </div>
+      <div class="grid projects">
+        <div class="proj">
+          <div>
+            <div class="chip tag">React • Node</div>
+            <h3>Smart Wardrobe</h3>
+            <p class="muted">Outfit generator using weather + calendar context. Edge‑cached Next.js app.</p>
+          </div>
+        </div>
+        <div class="proj">
+          <div>
+            <div class="chip tag">Three.js</div>
+            <h3>3D Sneaker Customizer</h3>
+            <p class="muted">Real‑time material swaps with PBR optics and AR preview.</p>
+          </div>
+        </div>
+        <div class="proj">
+          <div>
+            <div class="chip tag">Python • FastAPI</div>
+            <h3>Trend Radar</h3>
+            <p class="muted">Pipeline that scrapes, embeds, and clusters looks to spot micro‑trends.</p>
+          </div>
+        </div>
+        <div class="proj">
+          <div>
+            <div class="chip tag">Shopify</div>
+            <h3>Checkout Optimizer</h3>
+            <p class="muted">A/B tested upsells and express methods — +18% CR lift.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Gallery</h2>
+        <p class="muted">Snippets & snapshots</p>
+      </div>
+      <div class="grid gallery">
+        <a href="" target="_blank" rel="noopener">
+          <img src="image/headphone.jpg" alt="Gallery 3"/>
+        </a>
+        <a href="" target="_blank" rel="noopener">
+          <img src="image/laptop.jpg" alt="Gallery 4"/>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS / PROGRESS -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Skills</h2>
+        <p class="muted">Progress bars update on scroll</p>
+      </div>
+      <div class="grid skills">
+        <div class="skill">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+            <strong>HTML/CSS</strong><span class="muted">90%</span>
+          </div>
+          <div class="bar"><span data-skill="90"></span></div>
+        </div>
+        <div class="skill">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+            <strong>JavaScript</strong><span class="muted">85%</span>
+          </div>
+          <div class="bar"><span data-skill="85"></span></div>
+        </div>
+        <div class="skill">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+            <strong>UI/UX</strong><span class="muted">80%</span>
+          </div>
+          <div class="bar"><span data-skill="80"></span></div>
+        </div>
+        <div class="skill">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+            <strong>Backend</strong><span class="muted">70%</span>
+          </div>
+          <div class="bar"><span data-skill="70"></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Testimonials</h2>
+        <p class="muted">What clients say</p>
+      </div>
+      <div class="slider">
+        <div class="slides" id="slides">
+          <article class="slide">
+            <p>“An outstanding collaborator. Delivered beyond scope and elevated our brand experience.”</p>
+            <div class="who">
+              <img src="image/alex.jpg" alt="alex"/>
+              <div>
+                <strong>Alex Chen</strong>
+                <div class="muted">Product Lead, ModaTech</div>
+              </div>
+            </div>
+          </article>
+          <article class="slide">
+            <p>“The attention to detail and performance optimizations were game‑changing for us.”</p>
+            <div class="who">
+              <img src="image/henry.jpg" alt="henry"/>
+              <div>
+                <strong>Henry</strong>
+                <div class="muted">Founder, Atelier 9</div>
+              </div>
+            </div>
+          </article>
+          <article class="slide">
+            <p>“Superb communication and beautiful results. Would 100% work together again.”</p>
+            <div class="who">
+              <img src="image/steves.jpg" alt="steves"/>
+              <div>
+                <strong>Steves</strong>
+                <div class="muted">CTO, Nova Wear</div>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="dots" id="dots" aria-label="Testimonial pagination"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Contact</h2>
+        <p class="muted">Let’s build something great together</p>
+      </div>
+      <form id="contactForm" novalidate>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+          <input type="text" name="name" placeholder="Your name" required />
+          <input type="email" name="email" placeholder="Email" required />
+        </div>
+        <input type="text" name="subject" placeholder="Subject" />
+        <textarea name="message" placeholder="Your message" required></textarea>
+        <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+          <button class="btn primary" type="submit">Send Message</button>
+          <span class="note">This demo form uses client‑side validation only.</span>
+        </div>
+        <div class="success" id="successMsg">Thanks! Your message was validated locally </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container foot">
+      <div>© <span id="year"></span> Your Name. All rights reserved.</div>
+      <div class="social">
+        <a href="#" aria-label="Twitter"></a>
+        <a href="#" aria-label="GitHub"></a>
+        <a href="#" aria-label="LinkedIn"></a>
+      </div>
+    </div>
+  </footer>
+  </body>
+</html>
